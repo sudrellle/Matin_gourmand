@@ -1,0 +1,5 @@
+project_id = "ffgwjuxviwpjlyntfdao"
+
+# Page publique : les clients n'ont pas de compte. La fonction valide tout elle-meme.
+[functions.commande]
+verify_jwt = false
